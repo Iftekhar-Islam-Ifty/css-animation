@@ -1,0 +1,100 @@
+/* Common Codes */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+
+ol,ul{
+    list-style: none;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: white;
+}
+
+.container{
+    /* max-width: 1400px; */
+    margin: 300px auto; 
+    width: 500px;
+    height: 260px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #111;
+}
+
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+/* Common Codes */
+.wheel {
+  position: absolute;
+  top: 50%;
+  left: 40px;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 8px solid #ffb400;
+  transform: translatex(0) translateY(-50%) translatez(0);
+  transition: 1s ease;
+}
+.wheel2{
+  position: absolute;
+  inset:20px;
+  border: 3px dashed #ffb400;
+  border-radius: 50%;
+}
+.form-box {
+  position: absolute;
+  top: 50%;
+  right: -260px;
+  width: 220px;
+  transform: translateY(-50%);
+  opacity: 0;
+  transition: 1s ease;
+}
+.form-box h3 {
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.form-box input {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  background: #222;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+}
+
+.form-box input:focus {
+  outline: none;
+  background: #2a2a2a;
+}
+
+.form-box button {
+  width: 100%;
+  padding: 8px;
+  background: #ffb400;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* hover interaction */
+.container:hover .wheel {
+  transform: translate(210px, 50%) rotate(-660deg);
+}
+
+.container:hover .form-box {
+  right: 30px;
+  opacity: 1;
+}
